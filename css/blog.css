@@ -1,0 +1,218 @@
+:root {
+    --bg: #0d1b2a;
+    --bg-header: #0a0e1a;
+    --text: #b0c4de;
+    --accent: #4fc3f7;
+    --accent-hover: #81d4fa;
+    --card-bg: #0f1e33;
+    --card-border: #1e6fa8;
+    --card-text: #c8dff0;
+    --tip-bg: #071221;
+    --img-border: #1a3a5c;
+    --badge-bg: #1565c0;
+    --badge-text: #e3f2fd;
+}
+
+body.light-mode {
+    --bg: #eef4fb;
+    --bg-header: #d6e6f5;
+    --text: #1c2e44;
+    --accent: #0277bd;
+    --accent-hover: #01579b;
+    --card-bg: #ffffff;
+    --card-border: #4fc3f7;
+    --card-text: #1c2e44;
+    --tip-bg: #e1f0fb;
+    --img-border: #9bc4e2;
+    --badge-bg: #1976d2;
+    --badge-text: #ffffff;
+}
+
+header{
+    text-align: center;
+    padding: 1px;
+    background-color: var(--bg-header);
+    margin: 0;
+    color: var(--accent);
+    position: relative;
+}
+
+nav {
+    background-color: var(--bg-header);
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+
+nav a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: var(--accent-hover);
+    text-decoration: underline;
+}
+
+body {
+    background-color: var(--bg);
+    margin: 0;
+    color: var(--text);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Botão de alternância de tema */
+.theme-toggle {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    background: transparent;
+    border: 2px solid var(--accent);
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    padding: 6px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: border-color 0.3s, transform 0.2s;
+}
+
+.theme-toggle:hover {
+    transform: scale(1.1);
+    border-color: var(--accent-hover);
+}
+
+.theme-toggle img {
+    width: 100%;
+    height: 100%;
+    border: none;
+    margin: 0;
+    display: block;
+}
+
+/* Botões de aumentar/diminuir fonte */
+.font-btn {
+    position: absolute;
+    top: 12px;
+    background: transparent;
+    border: 2px solid var(--accent);
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    padding: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: border-color 0.3s, transform 0.2s;
+}
+
+.font-btn[aria-label="Aumentar fonte"] {
+    right: 116px;
+}
+
+.font-btn[aria-label="Diminuir fonte"] {
+    right: 64px;
+}
+
+.font-btn:hover {
+    transform: scale(1.1);
+    border-color: var(--accent-hover);
+}
+
+.font-btn img {
+    width: 100%;
+    height: 100%;
+    border: none;
+    margin: 0;
+    display: block;
+}
+
+img {
+    height: 500px;
+    width: 700px;
+    display: block;
+    margin: 0 auto;
+    border: 10px solid var(--img-border);
+}
+
+footer{
+    text-align: center;
+    background-color: var(--bg-header);
+    padding: 20px;
+    color: var(--accent);
+}
+
+.recipe-card {
+    background-color: var(--card-bg);
+    border: 2px solid var(--card-border);
+    border-radius: 12px;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 30px 40px;
+    color: var(--card-text);
+}
+
+.recipe-card h2 {
+    color: var(--accent);
+    font-size: 1.8rem;
+    border-bottom: 1px solid var(--card-border);
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+.recipe-card h3 {
+    color: var(--accent-hover);
+    font-size: 1.2rem;
+    margin-top: 24px;
+}
+
+.recipe-card ul,
+.recipe-card ol {
+    padding-left: 20px;
+    line-height: 1.9;
+}
+
+.recipe-card li {
+    margin-bottom: 6px;
+}
+
+.badge {
+    display: inline-block;
+    background-color: var(--badge-bg);
+    color: var(--badge-text);
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 0.85rem;
+    margin: 4px 4px 16px 0;
+}
+
+.tip-box {
+    background-color: var(--tip-bg);
+    border-left: 4px solid var(--card-border);
+    border-radius: 4px;
+    padding: 12px 16px;
+    margin-top: 20px;
+    font-size: 0.95rem;
+    color: var(--accent-hover);
+}
+
+.contact-form{
+    display: flex;
+    flex-direction: column;
+}
+
+/* Foto de perfil na página Sobre mim */
+.profile-photo {
+    height: auto;
+    width: 280px;
+    border-radius: 50%;
+    border: 8px solid var(--img-border);
+    margin: 30px auto;
+    object-fit: cover;
+    aspect-ratio: 1 / 1;
+}
+
+
